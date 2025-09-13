@@ -1,0 +1,15 @@
+5. É possível encerrar a ligação do item 4 com “10:20:35”?
+Sim. Basta usar o setter:
+lig.setHoraFim("10:20:35");
+Preenchendo o atributo horaFim sem alterar o construtor nem a lógica existente.
+
+6. Com início e término preenchidos, podemos calcular a duração?
+Sim.
+
+O que seria necessário:
+Converter as Strings "HH:MM:SS" em valores numéricos (horas, minutos, segundos).
+Transformar em um total de segundos (ou minutos) desde a meia-noite:
+segundos = h*3600 + m*60 + s
+
+Subtrair o total de início do total de fim para obter duração em segundos.
+Converter de volta para formato “HH:MM:SS”.

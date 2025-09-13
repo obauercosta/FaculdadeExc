@@ -1,0 +1,2 @@
+No primeiro, o clique nos botões ainda não acionava nada.
+No segundo, ao implementar o método actionPerformed, o clique passou a exibir uma informação no terminal, mostrando qual botão foi clicado e a classe que gerou o evento.

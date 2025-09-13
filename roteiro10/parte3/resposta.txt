@@ -1,0 +1,2 @@
+Na JanelaBorderLayout_v2 foi usado um diferente layout para cada painel interno, sendo eles o BorderLayout, FlowLayout e GridLayout
+
